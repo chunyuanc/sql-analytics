@@ -16,7 +16,7 @@ End-to-end analysis of larger datasets involving multiple questions, pattern dis
 
 
 
-## SQL Query Structure
+## Query Structure
 
 ```sql
 SELECT
