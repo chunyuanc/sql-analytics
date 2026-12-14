@@ -10,7 +10,7 @@ A mobile application records user activity in a session log. Each row in the `se
 
 ## Sample Data
 
-**Table Name:** `sessions`
+**Table name:** `sessions`
 | id | userId | duration |
 |----|--------|----------|
 | 1  | 101    | 15.7     |
