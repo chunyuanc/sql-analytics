@@ -9,7 +9,7 @@ A collection of SQL fundamentals, practical applications, and exploratory analys
 Focused practice on individual SQL concepts and syntax, including SELECT, WHERE, JOIN, GROUP BY, HAVING, CTEs, and Window Functions.
 
 ### Applications
-Realistic SQL problems that require combining multiple concepts to answer a specific question or solve a practical scenario.
+SQL problems that require combining multiple concepts to answer a specific question or solve a practical scenario.
 
 ### Data Exploration
 End-to-end analysis of larger datasets involving multiple questions, pattern discovery, and insight generation.
