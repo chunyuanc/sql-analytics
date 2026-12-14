@@ -1,9 +1,9 @@
-# sql-analytics
+# 📊 sql-analytics
 SQL analytics exercises, case studies, and data exploration projects.
 
 
 
-## Repository Structure
+## 📚 Repository Structure
 
 ### Fundamentals
 Focused practice on individual SQL concepts and syntax, including SELECT, WHERE, JOIN, GROUP BY, HAVING, CTEs, and Window Functions.
@@ -16,7 +16,7 @@ End-to-end analysis of larger datasets involving multiple questions, pattern dis
 
 
 
-## Query Structure
+## 🔢 Clause Order
 
 ```sql
 SELECT
@@ -27,8 +27,6 @@ HAVING
 ORDER BY
 LIMIT
 ```
-
-#### Quick Reference
 
 | Clause | Purpose |
 |----------|----------|
