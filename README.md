@@ -26,7 +26,7 @@ ORDER BY
 LIMIT
 ```
 
-### Quick Reference
+#### Quick Reference
 
 | Clause | Purpose |
 |----------|----------|
