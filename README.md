@@ -1,5 +1,5 @@
 # 📊 sql-analytics
-SQL analytics exercises, case studies, and data exploration projects.
+A collection of SQL fundamentals, practical applications, and exploratory analyses.
 
 
 
