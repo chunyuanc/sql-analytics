@@ -4,9 +4,7 @@
 
 ## Scenario
 
-A mobile application records user activity in a session log. Each row in the `sessions` table represents a completed session and stores the duration of that session in minutes.
-
-The analytics team wants to identify users who have engaged with the application multiple times and determine their average session duration.
+A mobile application records user activity in a session log. Each row in the `sessions` table represents a completed session and stores the duration of that session in minutes. The analytics team wants to identify users who have engaged with the application multiple times and determine their average session duration.
 
 
 
