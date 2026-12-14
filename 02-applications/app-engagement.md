@@ -48,3 +48,9 @@ HAVING COUNT(*) > 1;
 |--------|------------------|
 | 101    | 20.45            |
 | 103    | 20.6             |
+
+
+
+## Source
+
+- TestDome SQL Online Test - Sessions [https://www.testdome.com/tests/sql-online-test/12]
