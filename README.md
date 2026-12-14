@@ -12,7 +12,7 @@ Focused practice on individual SQL concepts and syntax, including SELECT, WHERE,
 SQL problems that require combining multiple concepts to answer a specific question or solve a practical scenario.
 
 ### Data Exploration
-End-to-end analysis of larger datasets involving multiple questions, pattern discovery, and insight generation.
+End-to-end analysis of larger or multiple datasets through relevant questions, pattern discovery, and insight generation.
 
 
 
