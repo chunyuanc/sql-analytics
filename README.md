@@ -12,8 +12,6 @@ Realistic SQL problems that require combining multiple concepts to answer a spec
 ### Data Exploration
 End-to-end analysis of larger datasets involving multiple questions, pattern discovery, and insight generation.
 
----
-
 ## SQL Query Structure
 
 ```sql
