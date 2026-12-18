@@ -52,4 +52,4 @@ WHERE id NOT IN (
 
 ## Source
 
-- [TestDome SQL Online Test - Sessions](https://www.testdome.com/tests/sql-online-test/12)
+- [TestDome SQL Online Test](https://www.testdome.com/tests/sql-online-test/12)
